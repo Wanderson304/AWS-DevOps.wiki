@@ -4,6 +4,9 @@
 [Construindo na AWS #1: Criando uma VPC do Zero Utilizando Terraform](https://www.youtube.com/watch?v=5AI7mbh4p08) <br>
 [Descomplicando o Terraform | HashiWeek](https://www.youtube.com/watch?v=4FellihAcV8) <br>
 [Curso de Terraform com AWS em Português](https://www.youtube.com/watch?v=bIPF_hzmQGE&list=PLWQmZVQayUUIgSmOj3GPH2BJcn0hOzIaP) <br>
+[DevOps: AWS com Terraform Automatizando sua infraestrutura](https://www.udemy.com/course/aws-com-terraform/) <br>
+
+Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/1.3-Terraform) <br>
 
 **Outros**
 
