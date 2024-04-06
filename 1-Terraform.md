@@ -9,6 +9,7 @@
 [DevOps Deployment Automation with Terraform, AWS and Docker](https://www.udemy.com/course/devops-deployment-automation-terraform-aws-docker/) <br>
 [Automating Enterprise Infrastructure - Terraform and Packer](https://www.udemy.com/course/terraform-and-packer/) <br>
 [Mastering Terraform - Integrating with Jenkins and Ansible](https://www.udemy.com/course/terraform-iac-aws/) <br>
+[Terraform Full Course in 9 hours](https://www.youtube.com/watch?v=8ajLARoQwHM) <br>
 
 Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/1.3-Terraform**) <br>
 
