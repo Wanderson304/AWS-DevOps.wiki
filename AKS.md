@@ -5,6 +5,7 @@
 [Terraformando o EKS](https://www.youtube.com/watch?v=-ghbb9PyGxY&list=PLsyPhquWMjqGGqK0Q43ifzkEEX7TXbuj0) <br>
 [MEU PRIMEIRO CONTAINER NA AWS COM ECS](https://www.youtube.com/watch?v=FibA6FdMO7E) <br>
 [Kubernetes on AWS: Create EKS Step By Step for Beginners](https://www.youtube.com/watch?v=VeC85k6PAY4) <br>
+[Como criar um cluster Kubernetes na AWS com EKS](https://www.youtube.com/watch?v=JrT5YV1KMeY) <br>
 
 Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/3.-Kubernetes) <br>
 
