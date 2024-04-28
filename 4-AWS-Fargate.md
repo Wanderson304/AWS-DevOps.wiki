@@ -1,0 +1,8 @@
+**AWS Fargate**
+
+[Doc AWS Fargate](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/AWS_Fargate.html) <br>
+
+[]() <br>
+[]() <br>
+[]() <br>
+
