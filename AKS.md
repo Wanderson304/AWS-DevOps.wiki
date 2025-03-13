@@ -9,6 +9,7 @@
 [AWS EKS - Elastic Kubernetes Service - Documentação](https://stacksimplify.com/aws-eks/) [[Maratonar]]  <br> 
 [AWS EKS - Elastic Kubernetes Service - Masterclass](https://www.udemy.com/course/aws-eks-kubernetes-masterclass-devops-microservices/?referralCode=257C9AD5B5AF8D12D1E1) - [[Maratonar]] <br>
 [Deploy automatizado de Containers no EKS + GitHub Actions Pipeline](https://www.youtube.com/watch?v=IrQO4o6iljI) <br>
+[AWS EKS (Elastic Kubernetes Service)](https://www.udemy.com/course/aws-eks-elastic-kubernetes-service/) <br>
 
 Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/3.-Kubernetes) <br>
 
