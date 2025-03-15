@@ -1,6 +1,6 @@
 **AKS**
 
-[Doc AKS](https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html) <br>
+[Doc EKS](https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html) <br>
 
 [Terraformando o EKS](https://www.youtube.com/watch?v=-ghbb9PyGxY&list=PLsyPhquWMjqGGqK0Q43ifzkEEX7TXbuj0) <br>
 [MEU PRIMEIRO CONTAINER NA AWS COM ECS](https://www.youtube.com/watch?v=FibA6FdMO7E) <br>
