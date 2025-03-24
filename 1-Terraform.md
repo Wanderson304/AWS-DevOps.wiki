@@ -12,8 +12,6 @@
 [Terraform Full Course in 9 hours](https://www.youtube.com/watch?v=8ajLARoQwHM) <br>
 [HashiCorp Terraform Associate Certification Course (003)](https://www.youtube.com/watch?v=OHzZ7KuioMA) <br>
 
-Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/1.3-Terraform**) <br>
-
 Terraform AWS
 
 [Doc terraform/AWS](https://registry.terraform.io/providers/hashicorp/aws/latest/docs) <br>
