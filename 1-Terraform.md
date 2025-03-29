@@ -61,7 +61,7 @@ Outros
 [Terraform - Bootstrap EC2 Apache HTTP Server](https://www.youtube.com/watch?v=rvR4nYXAp_0&list=PL4ESbIHXST_RuYxJ7ypVV5hQOgo18OHyR&index=1) <br>
 
 [How to Bootstrapping Linux & Windows Azure VMs with](https://gmusumeci.medium.com/how-to-bootstrapping-azure-vms-with-terraform-c8fdaa457836) <br>
-[Terraform - Do Básico ao Avançado 2022](https://www.udemy.com/course/terraform-do-basico-ao-avancado/? fbclid=IwAR2dYBi86p0g_Ys_KfIzrVAjxH2ZyHHykCjMqE90QBiXqitEsreBN7wV0GI&couponCode=A3885D09C181D35AD318) <br>
+[Terraform - 2025](https://www.udemy.com/course/terraform-do-basico-ao-avancado/ fbclid=IwAR2dYBi86p0g_Ys_KfIzrVAjxH2ZyHHykCjMqE90QBiXqitEsreBN7wV0GI&couponCode=A3885D09C181D35AD318) <br>
 
 [Terraform: Criando uma VPC na AWS](https://www.youtube.com/watch?v=NkdesnydTFo) <br>
 [Criando VPC com uma subnet pública utilizando Terraform](https://thecloudbootcamp.com/pt/blog/aws/criando-vpc-com-uma-subnet-publica-utilizando-terraform/) <br>
