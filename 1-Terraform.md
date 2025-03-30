@@ -1,5 +1,7 @@
 **Terraform**
 
+Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/0.-Treinamentos) <br>
+
 [Infraestrutura como código usando Terraform](https://www.youtube.com/watch?v=LzENAjVzlqE) <br>
 [Construindo na AWS #1: Criando uma VPC do Zero Utilizando Terraform](https://www.youtube.com/watch?v=5AI7mbh4p08) <br>
 [Descomplicando o Terraform | HashiWeek](https://www.youtube.com/watch?v=4FellihAcV8) <br>
