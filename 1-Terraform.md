@@ -5,6 +5,8 @@
 [Descomplicando o Terraform | HashiWeek](https://www.youtube.com/watch?v=4FellihAcV8) <br>
 [Curso de Terraform com AWS em Português](https://www.youtube.com/watch?v=bIPF_hzmQGE&list=PLWQmZVQayUUIgSmOj3GPH2BJcn0hOzIaP) <br>
 [DevOps: AWS com Terraform Automatizando sua infraestrutura](https://www.udemy.com/course/aws-com-terraform/) <br>
+[Mini Curso DevOps e AWS | Terraform - Aula 01](https://www.youtube.com/watch?v=OfVIYff3KqU) <br>
+
 
 [DevOps Deployment Automation with Terraform, AWS and Docker](https://www.udemy.com/course/devops-deployment-automation-terraform-aws-docker/) <br>
 [Automating Enterprise Infrastructure - Terraform and Packer](https://www.udemy.com/course/terraform-and-packer/) <br>
